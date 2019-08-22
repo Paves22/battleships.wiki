@@ -1,4 +1,5 @@
-###Screen Shots
+#Screen Shots
+
 ## Intro/Splash Screen
 ![Splash screen](Screen_shots/Splash Screen.JPG)
 
