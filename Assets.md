@@ -1,4 +1,3 @@
-# Assets
 A list of assets used in the project.
 ## Images
 * Minimalist image of each type of ship (bird's eye view)
